@@ -32,7 +32,7 @@ spec:
         {{- toYaml . | nindent 8 }}
       {{- end }}
       containers:
-        - name: {{ .Chart.Name }}
+        - name: authenticator
           {{- with .Values.authenticator.securityContext }}
           securityContext:
             {{- toYaml . | nindent 12 }}
